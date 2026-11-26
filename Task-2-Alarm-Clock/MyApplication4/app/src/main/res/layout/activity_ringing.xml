@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1E1736"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="28dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="⏰"
+        android:textSize="65sp" />
+
+    <TextView
+        android:id="@+id/ringingLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:letterSpacing="0.15"
+        android:text="ALARM RINGING"
+        android:textColor="#D8C5FF"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/ringingTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="07:30 AM"
+        android:textColor="#FFFFFF"
+        android:textSize="54sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/greetingText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:text="Good Morning! 💜"
+        android:textColor="#C9B9E8"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <!-- Math Challenge Card (Visible if Math Challenge Enabled) -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/mathCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:backgroundTint="#2E2452"
+        android:visibility="gone"
+        app:cardCornerRadius="16dp"
+        app:strokeColor="#5B4A8D"
+        app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🧩 Solve to Dismiss Alarm"
+                android:textColor="#E9DFFB"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/mathQuestionText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="15 + 27 = ?"
+                android:textColor="#FFFFFF"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/mathAnswerInput"
+                android:layout_width="160dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="12dp"
+                android:background="#3D306A"
+                android:gravity="center"
+                android:hint="Answer"
+                android:inputType="number"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#9D8FC2"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <Button
+        android:id="@+id/snoozeButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="14dp"
+        android:backgroundTint="#8065C5"
+        android:text="SNOOZE · 5 MINUTES"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/dismissButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:backgroundTint="#E9DFFB"
+        android:text="DISMISS ALARM"
+        android:textColor="#38245B"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
