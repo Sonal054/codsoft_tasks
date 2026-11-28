@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">University Attendance</string>
+    <string name="campus_attendance">Campus Attendance</string>
+    <string name="track_classes">Track your classes and attendance</string>
+    <string name="overall_attendance">Overall Attendance</string>
+    <string name="initial_percentage">0.0%</string>
+    <string name="total_subjects_format">Total Subjects: %d</string>
+    <string name="my_subjects">My Subjects</string>
+    <string name="add_subject_btn">+ Add Subject</string>
+    <string name="empty_subjects_text">No subjects added yet.\nTap Add Subject to get started.</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="warning_low_attendance">⚠ Warning: Attendance is below 75%!</string>
+    <string name="mark_present">Mark Present</string>
+    <string name="mark_absent">Mark Absent</string>
+    <string name="view_attendance_history">View Attendance History</string>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Task1_ToDoList</string>
+    <string name="empty_state_message">No tasks yet. Add one to get started!</string>
+    <string name="no_tasks_description">No tasks illustration</string>
+</resources>
